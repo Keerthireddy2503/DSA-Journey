@@ -81,3 +81,23 @@ Test it with different cases
 🚧 Actively learning and updating
 
 This repository represents my ongoing DSA journey. The solutions may improve over time as I learn better approaches and techniques.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0930-binary-subarrays-with-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0930-binary-subarrays-with-sum) |
+## Sliding Window
+|  |
+| ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0930-binary-subarrays-with-sum) |
+## Prefix Sum
+|  |
+| ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0930-binary-subarrays-with-sum) |
+<!---LeetCode Topics End-->

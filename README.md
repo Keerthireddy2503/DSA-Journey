@@ -88,6 +88,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0930-binary-subarrays-with-sum) |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 ## Hash Table
 |  |
 | ------- |
@@ -100,4 +101,12 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0930-binary-subarrays-with-sum) |
+## Two Pointers
+|  |
+| ------- |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1855-maximum-distance-between-a-pair-of-values) |
+## Binary Search
+|  |
+| ------- |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 <!---LeetCode Topics End-->

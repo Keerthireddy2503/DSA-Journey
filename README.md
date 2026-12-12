@@ -87,6 +87,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 ## Array
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0239-sliding-window-maximum) |
 | [0930-binary-subarrays-with-sum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0930-binary-subarrays-with-sum) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 ## Hash Table
@@ -96,6 +97,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 ## Sliding Window
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0239-sliding-window-maximum) |
 | [0930-binary-subarrays-with-sum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0930-binary-subarrays-with-sum) |
 ## Prefix Sum
 |  |
@@ -109,4 +111,20 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1855-maximum-distance-between-a-pair-of-values) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->

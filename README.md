@@ -135,4 +135,12 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0025-reverse-nodes-in-k-group) |
+## Stack
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0155-min-stack) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->

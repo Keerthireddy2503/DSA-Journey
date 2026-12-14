@@ -143,4 +143,20 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0155-min-stack) |
+## Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->

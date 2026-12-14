@@ -139,6 +139,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0155-min-stack) |
+| [0856-score-of-parentheses](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Design
 |  |
@@ -163,5 +164,10 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 ## String
 |  |
 | ------- |
+| [0856-score-of-parentheses](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0856-score-of-parentheses](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0856-score-of-parentheses) |
 <!---LeetCode Topics End-->

@@ -154,6 +154,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0199-binary-tree-right-side-view) |
+| [0543-diameter-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -161,6 +162,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0199-binary-tree-right-side-view) |
+| [0543-diameter-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -176,6 +178,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0199-binary-tree-right-side-view) |
+| [0543-diameter-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0543-diameter-of-binary-tree) |
 ## String
 |  |
 | ------- |
@@ -185,4 +188,8 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0856-score-of-parentheses](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0856-score-of-parentheses) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->

@@ -138,6 +138,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 ## Stack
 |  |
 | ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0155-min-stack) |
 | [0856-score-of-parentheses](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -149,10 +150,12 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -161,6 +164,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 ## String
 |  |
 | ------- |

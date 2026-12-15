@@ -149,20 +149,24 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 ## String

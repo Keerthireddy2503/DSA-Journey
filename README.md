@@ -106,6 +106,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 ## Two Pointers
 |  |
 | ------- |
+| [0061-rotate-list](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0061-rotate-list) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 ## Binary Search
 |  |
@@ -131,6 +132,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0025-reverse-nodes-in-k-group) |
+| [0061-rotate-list](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0061-rotate-list) |
 ## Recursion
 |  |
 | ------- |

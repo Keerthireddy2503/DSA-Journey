@@ -90,6 +90,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [0239-sliding-window-maximum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0239-sliding-window-maximum) |
 | [0930-binary-subarrays-with-sum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0930-binary-subarrays-with-sum) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1855-maximum-distance-between-a-pair-of-values) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -108,6 +109,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | ------- |
 | [0061-rotate-list](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0061-rotate-list) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1855-maximum-distance-between-a-pair-of-values) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -192,6 +194,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | ------- |
 | [0856-score-of-parentheses](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Bracket Sequences
 |  |
 | ------- |

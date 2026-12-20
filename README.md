@@ -203,4 +203,28 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0543-diameter-of-binary-tree) |
+## Math
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0292-nim-game) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->

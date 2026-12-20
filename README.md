@@ -94,6 +94,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 ## Hash Table
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0146-lru-cache) |
 | [0930-binary-subarrays-with-sum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0930-binary-subarrays-with-sum) |
 ## Sliding Window
 |  |
@@ -135,6 +136,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0061-rotate-list) |
+| [0146-lru-cache](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0146-lru-cache) |
 ## Recursion
 |  |
 | ------- |
@@ -149,6 +151,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0155-min-stack) |
 ## Tree
 |  |
@@ -227,4 +230,8 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0292-nim-game) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->

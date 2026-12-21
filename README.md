@@ -91,11 +91,13 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [0930-binary-subarrays-with-sum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0930-binary-subarrays-with-sum) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 ## Hash Table
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0146-lru-cache) |
 | [0930-binary-subarrays-with-sum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0930-binary-subarrays-with-sum) |
+| [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 ## Sliding Window
 |  |
 | ------- |
@@ -198,6 +200,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [0856-score-of-parentheses](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -234,4 +237,12 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0146-lru-cache) |
+## Greedy
+|  |
+| ------- |
+| [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
+## Counting
+|  |
+| ------- |
+| [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 <!---LeetCode Topics End-->

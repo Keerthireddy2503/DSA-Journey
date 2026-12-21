@@ -148,6 +148,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | ------- |
 | [0145-binary-tree-postorder-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0155-min-stack) |
+| [0316-remove-duplicate-letters](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0316-remove-duplicate-letters) |
 | [0856-score-of-parentheses](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Design
@@ -197,6 +198,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 ## String
 |  |
 | ------- |
+| [0316-remove-duplicate-letters](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0316-remove-duplicate-letters) |
 | [0856-score-of-parentheses](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -240,9 +242,14 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 ## Greedy
 |  |
 | ------- |
+| [0316-remove-duplicate-letters](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0316-remove-duplicate-letters) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 ## Counting
 |  |
 | ------- |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0316-remove-duplicate-letters](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0316-remove-duplicate-letters) |
 <!---LeetCode Topics End-->

@@ -98,6 +98,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [0146-lru-cache](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0146-lru-cache) |
 | [0930-binary-subarrays-with-sum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0930-binary-subarrays-with-sum) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
+| [2262-total-appeal-of-a-string](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
@@ -204,6 +205,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
+| [2262-total-appeal-of-a-string](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bracket Sequences
 |  |
@@ -260,4 +262,8 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2262-total-appeal-of-a-string](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
 <!---LeetCode Topics End-->

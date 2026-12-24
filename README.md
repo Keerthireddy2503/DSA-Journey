@@ -219,10 +219,12 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0319-bulb-switcher) |
 ## Brainteaser
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |

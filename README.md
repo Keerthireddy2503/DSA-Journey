@@ -178,6 +178,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [0145-binary-tree-postorder-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -186,6 +187,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0199-binary-tree-right-side-view) |
+| [0672-bulb-switcher-ii](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -220,6 +222,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | ------- |
 | [0292-nim-game](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
 | ------- |
@@ -268,4 +271,8 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->

@@ -92,6 +92,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
+| [3842-toggle-light-bulbs](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -101,6 +102,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2262-total-appeal-of-a-string](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -270,6 +272,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -278,4 +281,8 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->

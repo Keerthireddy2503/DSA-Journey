@@ -174,6 +174,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [0199-binary-tree-right-side-view](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0662-maximum-width-of-binary-tree) |
+| [2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -195,6 +196,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [0199-binary-tree-right-side-view](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0199-binary-tree-right-side-view) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0662-maximum-width-of-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
+| [2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level) |
 ## Binary Tree
 |  |
 | ------- |
@@ -207,6 +209,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [0199-binary-tree-right-side-view](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0662-maximum-width-of-binary-tree) |
+| [2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level) |
 ## String
 |  |
 | ------- |

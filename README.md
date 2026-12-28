@@ -170,6 +170,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0110-balanced-binary-tree) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0543-diameter-of-binary-tree) |
@@ -181,6 +182,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [0100-same-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0110-balanced-binary-tree) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0543-diameter-of-binary-tree) |
@@ -205,6 +207,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0110-balanced-binary-tree) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0543-diameter-of-binary-tree) |

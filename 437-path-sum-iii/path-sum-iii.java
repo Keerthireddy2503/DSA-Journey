@@ -14,22 +14,38 @@
  * }
  */
 class Solution {
-    int count;
-    public int pathSum(TreeNode root, int targetSum) {
-         if(root==null) return 0;
-         dfs(root,targetSum);
-         pathSum(root.left,targetSum);
-         pathSum(root.right,targetSum);
-         return count;
+    int count = 0;
+    // public int pathSum(TreeNode root, int targetSum) {
+    //      if(root==null) return 0;
+    //      dfs(root,targetSum);
+    //      pathSum(root.left,targetSum);
+    //      pathSum(root.right,targetSum);
+    //      return count;
+    // }
+    // void  dfs(TreeNode root,long sum){
+    //     if(root==null) return;
+    //     if(sum==root.val) count++;
+    //     dfs(root.left,sum-root.val);
+    //     dfs(root.right,sum-root.val);
+    // }
+
+    public int pathSum(TreeNode root,int targetSum){
+        if(root==null) return 0;
+        long sum = 0L;
+        Map<Long,Integer> map = new HashMap<Long,Integer>();
+        map.put(sum,1);
+        dfs(root,sum,targetSum,map);
+        return count;
     }
-    void  dfs(TreeNode root,long sum){
+    public void dfs(TreeNode root,long sum,int targetSum,Map<Long,Integer> map){
         if(root==null) return;
-        if(sum==root.val) count++;
-        dfs(root.left,sum-root.val);
-        dfs(root.right,sum-root.val);
+        sum+=root.val;
+        count+=map.getOrDefault(sum-targetSum,0);
+        map.put(sum,map.getOrDefault(sum,0)+1);
+        dfs(root.left,sum,targetSum,map);
+        dfs(root.right,sum,targetSum,map);
+        map.put(sum,map.get(sum)-1);
     }
-
-
 
 
 

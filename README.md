@@ -303,10 +303,12 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0338-counting-bits](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0338-counting-bits) |
 | [2262-total-appeal-of-a-string](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0338-counting-bits](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0338-counting-bits) |
 | [0672-bulb-switcher-ii](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 ## Simulation
 |  |

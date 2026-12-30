@@ -149,6 +149,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0025-reverse-nodes-in-k-group) |
+| [0231-power-of-two](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0231-power-of-two) |
 ## Stack
 |  |
 | ------- |
@@ -250,6 +251,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0231-power-of-two) |
 | [0292-nim-game](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
@@ -308,6 +310,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0338-counting-bits) |
 | [0672-bulb-switcher-ii](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 ## Simulation

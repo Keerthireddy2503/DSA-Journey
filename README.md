@@ -88,6 +88,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0239-sliding-window-maximum) |
+| [0268-missing-number](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0268-missing-number) |
 | [0930-binary-subarrays-with-sum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0930-binary-subarrays-with-sum) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -98,6 +99,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0146-lru-cache](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0146-lru-cache) |
+| [0268-missing-number](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0268-missing-number) |
 | [0930-binary-subarrays-with-sum](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0930-binary-subarrays-with-sum) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2262-total-appeal-of-a-string](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
@@ -122,6 +124,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0268-missing-number) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 ## Queue
 |  |
@@ -253,6 +256,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0342-power-of-four) |
@@ -301,6 +305,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0268-missing-number) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
@@ -313,6 +318,7 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0342-power-of-four) |
 | [0672-bulb-switcher-ii](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0672-bulb-switcher-ii) |

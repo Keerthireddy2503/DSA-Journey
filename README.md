@@ -331,4 +331,8 @@ This repository represents my ongoing DSA journey. The solutions may improve ove
 |  |
 | ------- |
 | [0113-path-sum-ii](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/0113-path-sum-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Keerthireddy2503/DSA-Journey/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
